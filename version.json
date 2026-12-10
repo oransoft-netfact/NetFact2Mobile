@@ -6,9 +6,9 @@
   "windows": { "versionCode": 6020, "versionName": "1.9.0",
     "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2Mobile_setup_v1.9.0+6020_2026-12-10_10-23-07.exe"
   },
-  "web": { "versionCode": 6003, "versionName": "1.9.0",
+  "web": { "versionCode": 6020, "versionName": "1.9.0",
     "changeLog": "Correctifs API",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/NetFact2_Web_setup_v1.9.0+6003_2026-11-17_11-14-08.exe"
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/NetFact2_Web_setup_v1.9.0+6020_2026-12-10_11-17-42.exe"
   },
   "api": { "versionCode": 1862, "versionName": "1.0.1",
     "changeLog": "Correctifs API",
