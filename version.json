@@ -3,12 +3,12 @@
   "android": { "versionCode": 6024, "versionName": "1.9.0",
     "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/app-arm64-v8a-gestion-release.apk"
   },
-  "windows": { "versionCode": 6023, "versionName": "1.9.0",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2Mobile_setup_v1.9.0+6023_2026-12-21_11-29-26.exe"
+  "windows": { "versionCode": 6026, "versionName": "1.9.0",
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2Mobile_setup_v1.9.0+6026_2026-12-21_18-43-38.exe"
   },
-  "web": { "versionCode": 6024, "versionName": "1.9.0",
+  "web": { "versionCode": 6026, "versionName": "1.9.0",
     "changeLog": "Correctifs API",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/NetFact2_Web_setup_v1.9.0+6024_2026-12-21_11-49-05.exe"
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/NetFact2_Web_setup_v1.9.0+6026_2026-12-21_18-47-06.exe"
   },
   "api": { "versionCode": 1863, "versionName": "1.0.1",
     "changeLog": "Correctifs API",
