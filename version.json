@@ -1,16 +1,26 @@
 {
   "changeLog": "Correctifs et améliorations",
-  "android": { "versionCode": 6030, "versionName": "1.9.0",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/Netmobile_Gestion_v1.9.0+6030-arm64.apk"
+  "android": {
+    "versionCode": 6030,
+    "versionName": "1.9.0",
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/Netmobile_Gestion_v1.9.0+6030-arm64.apk",
+    "sha256": "8b262f466646f90d34f0586ba3cbb455775dc0d574768f2c9e9937e8d05d4b01"
   },
-  "windows": { "versionCode": 6031, "versionName": "1.9.0",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2Mobile_setup_v1.9.0+6031_2026-12-24_20-30-12.exe"
+  "windows": {
+    "versionCode": 6031,
+    "versionName": "1.9.0",
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2Mobile_setup_v1.9.0+6031_2026-12-24_20-30-12.exe",
+    "sha256": "b7305bd01a863ca962448e785cc636b0f5913ff200e02ac13d323518de4f16a3"
   },
-  "web": { "versionCode": 6031, "versionName": "1.9.0",
+  "web": {
+    "versionCode": 6031,
+    "versionName": "1.9.0",
     "changeLog": "Correctifs API",
-    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/NetFact2_Web_setup_v1.9.0+6031_2026-12-24_20-33-23.exe"
+    "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2_Web_setup_v1.9.0+6031_2026-12-24_20-33-23.exe"
   },
-  "api": { "versionCode": 1864, "versionName": "1.0.1",
+  "api": {
+    "versionCode": 1864,
+    "versionName": "1.0.1",
     "changeLog": "Correctifs API",
     "url": "https://github.com/oransoft-netfact/NetFact2Mobile/releases/download/Application/NetFact2API_Pack.zip"
   }
